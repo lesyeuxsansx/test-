@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexify - Die KI-gestützte Plattform für effiziente Meetings und Organisation</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary: #1565c0; --accent: #42a5f5; --text: #212121; }
+        body { font-family: 'Outfit', sans-serif; color: var(--text); background: #f5f9ff; margin: 0; }
+        header { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&q=80'); background-size: cover; color: white; text-align: center; padding: 100px 20px; }
+        section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+        .btn { background: var(--primary); color: white; padding: 15px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+        footer { background: #333; color: white; text-align: center; padding: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Flexify deine Organisation.</h1>
+        <p>Die erste KI-gestützte Plattform, die Meetings optimiert und deine Unternehmensprozesse flexibler macht.</p>
+        <a href="#preorder" class="btn" aria-label="Jetzt Enterprise-Lizenz anfragen">Jetzt Enterprise-Lizenz anfragen</a>
+    </header>
+
+    <section id="about">
+        <h2>Über uns & Unsere Identität</h2>
+        <p>Die Flexify GmbH ist ein Wiener Start-Up mit der Vision: Effiziente Zusammenarbeit durch KI für große Unternehmen.</p>
+        <!-- Markenbeschreibung hier wie im Beispiel -->
+    </section>
+
+    <!-- Weitere Sections: Features, Demo-Video, Soundscapes etc. -->
+
+    <section id="features">
+        <h2>Warum Flexify?</h2>
+        <ul>
+            <li><strong>Meeting-Alarm:</strong> Automatische Agenda-Vorbereitung und Zeitoptimierung.</li>
+            <li><strong>KI-Analyse:</strong> Transkription, Action-Items und Follow-ups automatisch.</li>
+            <li><strong>Integration:</strong> Nahtlos mit Microsoft Teams, Zoom, Calendar etc.</li>
+        </ul>
+    </section>
+
+    <section id="demo">
+        <h2>Produkt-Demo</h2>
+        <video controls aria-label="Demo-Video von Flexify in einem Unternehmen">
+            <source src="https://player.vimeo.com/external/example.mp4" type="video/mp4"> <!-- Ersetze durch Pexels-Link -->
+            Ihr Browser unterstützt kein Video.
+        </video>
+    </section>
+
+    <section id="sounds">
+        <h2>Focus Sounds</h2>
+        <p>Produktive Ambient-Sounds für konzentriertes Arbeiten.</p>
+        <audio controls>
+            <source src="https://example.com/office-ambient.ogg" type="audio/ogg">
+        </audio>
+    </section>
+
+    <nav aria-label="Hauptnavigation">
+        <a href="about.html">Über uns & Marke</a> |
+        <a href="accessibility.html">Barrierefreiheit</a> |
+        <a href="copyright.html">Bildnachweis</a> |
+        <a href="license.html">Lizenz</a> |
+        <a href="privacy.html">Datenschutz</a> |
+        <a href="imprint.html">Impressum & Kontakt</a>
+    </nav>
+
+    <footer>
+        <p>© 2026 Dein Name. Projektarbeit. Alle Rechte vorbehalten.</p>
+    </footer>
+</body>
+</html>
